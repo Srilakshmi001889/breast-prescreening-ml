@@ -11,7 +11,7 @@ st.set_page_config(page_title="IoT Breast Pre-Screening ML", layout="wide")
 st.title("🩺 IoT & ML Dual-Modal Breast Pre-Screening System")
 st.markdown("**Live Blynk Cloud Telemetry + Random Forest Tissue Classifier**")
 
-BLYNK_TOKEN = "cyWNcU2MYHqd_1kaolv6uUmswnFpvvng"
+BLYNK_TOKEN = "cyWNcU2NYHqd_1ksolv6uHmawnFpvung"
 BLYNK_URL = f"https://blynk.cloud{BLYNK_TOKEN}&V0&V1"
 
 # ==========================================
